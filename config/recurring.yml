@@ -1,3 +1,7 @@
+production:
+  database_backup:
+    class: DatabaseBackupJob
+    schedule: every day at 3am
 # production:
 #   periodic_cleanup:
 #     class: CleanSoftDeletedRecordsJob
