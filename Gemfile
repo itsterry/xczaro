@@ -57,6 +57,9 @@ group :development, :test do
 
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
+
+  # Testing framework [https://rspec.info/]
+  gem "rspec-rails"
 end
 
 group :development do
@@ -69,3 +72,7 @@ gem "dotenv", "~> 3.2"
 
 gem "faraday_middleware-aws-sigv4", "~> 1.0"
 gem "aws-sdk-s3"
+
+group :test do
+  gem "simplecov", require: false
+end
