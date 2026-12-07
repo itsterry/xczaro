@@ -21,7 +21,7 @@ servers:
 proxy:
   ssl: true
   hosts: 
-    - xczaro.morseinternal.com
+    - xczaro.mymenuchoices.com
 
 # Credentials for your image host.
 registry:
