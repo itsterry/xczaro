@@ -123,13 +123,13 @@ GEM
     erubi (1.13.1)
     et-orbi (1.4.2)
       tzinfo
-    faraday (2.15.1)
+    faraday (2.16.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
       logger
     faraday-net_http (3.5.0)
       net-http (~> 0.5)
-    faraday_middleware-aws-sigv4 (1.0.2)
+    faraday_middleware-aws-sigv4 (1.0.3)
       aws-sigv4 (~> 1.0)
       faraday (>= 2.0, < 3)
     fugit (1.14.0)
